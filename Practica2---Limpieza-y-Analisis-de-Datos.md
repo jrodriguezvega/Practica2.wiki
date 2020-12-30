@@ -1,4 +1,4 @@
-# Welcome to the Practica2 wiki!
+# Welcome to the Practica2 - Limpieza y Analisis de Datos wiki!
 
 ### Miembros del proyecto:
 
