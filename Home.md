@@ -7,7 +7,7 @@
 
 ### Descripción de los ficheros
 
-_**Nota: **_ En el directorio **Solucion** se encuentran los ficheros .html y .pdf junto con el conjunto de datos procesado y limpio (.csv)
+_**Nota:**_ En el directorio **Solucion** se encuentran los ficheros .html y .pdf junto con el conjunto de datos procesado y limpio (.csv)
 
 * ***"Practica2_Limpieza y Analisis de Datos.Rmd"***: Este archivo en R Markdown permite ejecutar el código en R y generar la memoria (junto con el código) en formato pdf y html.
 * ***"Practica2_Limpieza y Analisis de Datos.html"***: Contiene la respuestas a las preguntas planteadas en el enunciado de la práctica, incluyendo el código y las gráficas de resultados en formato html.
